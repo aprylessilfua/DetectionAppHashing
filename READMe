@@ -1,0 +1,14 @@
+# Hash-Based Duplicate File Detector
+# Overview
+This application scans a selected directory and its subdirectories to detect duplicate files. It uses the SHA-256 cryptographic hashing algorithm to guarantee file similarity based on contents, rather than just file names.
+
+# Prerequisites
+* Python 3.6 or higher installed.
+* No external libraries are required. The program relies entirely on standard Python libraries (`os`, `hashlib`, `tkinter`, `threading`).
+
+# How to Run
+1. Open a terminal or command prompt.
+2. Navigate to the folder containing `duplicate_finder.py`.
+3. Run the following command:
+   ```bash
+   python duplicate_finder.py
